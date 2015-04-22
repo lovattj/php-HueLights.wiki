@@ -4,4 +4,8 @@ This is a PHP client library that controls the Phillips Hue light system. I'll k
 
 This Wiki has the help and the method reference for you.
 
-[[Getting Started]]
+[[Getting Started]]<br>
+[[Authentication]]
+
+[[Light Settings]]<br>
+[[Info Settings]]

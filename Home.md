@@ -7,5 +7,6 @@ This Wiki has the help and the method reference for you.
 [[Getting Started]]<br>
 [[Authentication]]
 
-[[Light Settings]]<br>
-[[Info Settings]]
+### Light Settings
+
+[[ Lights() ]]

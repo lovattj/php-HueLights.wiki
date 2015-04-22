@@ -9,18 +9,18 @@ This Wiki has the help and the method reference for you.
 
 ### Light Settings
 
-[[ Lights() ]]
-[[ Describe() ]]
-[[ LightOn() ]]
-[[ LightOff() ]]
-[[ LightBrightness ]]
-[[ LightHue ]]
+[[ Lights() ]]<br>
+[[ Describe() ]]<br>
+[[ LightOn() ]]<br>
+[[ LightOff() ]]<br>
+[[ LightBrightness ]]<br>
+[[ LightHue ]]<br>
 [[ LightSaturation ]]
 
 ### Info Settings
 
-[[ Info() ]]
-[[ AddUser() ]]
-[[ DescribeConfiguration ]]
-[[ DescribeAllLights ]]
+[[ Info() ]]<br>
+[[ AddUser() ]]<br>
+[[ DescribeConfiguration ]]<br>
+[[ DescribeAllLights ]]<br>
 [[ CountLights ]]

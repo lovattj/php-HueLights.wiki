@@ -9,7 +9,7 @@ None
 
 **Returns:**<br>
 Instance of object ready for method chaining.<br>
-If this method is the last in the chain, a JSON-encoded array containing containing the light ID and new status
+If this method is the last in the chain, a JSON-encoded string containing the light ID and new status
 will be available to any calling function that forces PHP to call `__toString()`, e.g. `echo` or `json_decode`.
 
 **Throws:**<br>

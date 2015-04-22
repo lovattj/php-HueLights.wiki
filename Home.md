@@ -10,12 +10,12 @@ This Wiki has the help and the method reference for you.
 ### Light Settings
 
 [[ Lights() ]]<br>
-[[ Describe() ]]<br>
-[[ LightOn() ]]<br>
-[[ LightOff() ]]<br>
-[[ LightBrightness ]]<br>
-[[ LightHue ]]<br>
-[[ LightSaturation ]]
+ [[ Describe() ]]<br>
+ [[ LightOn() ]]<br>
+ [[ LightOff() ]]<br>
+ [[ LightBrightness ]]<br>
+ [[ LightHue ]]<br>
+ [[ LightSaturation ]]
 
 ### Info Settings
 

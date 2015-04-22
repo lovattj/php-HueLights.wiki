@@ -5,17 +5,18 @@ This is a PHP client library that controls the Phillips Hue light system. I'll k
 This Wiki has the help and the method reference for you.
 
 [[Getting Started]]<br>
-[[Authentication]]
+[[Authentication]]<br>
+[[Method Chaining]]
 
 ### Light Settings
 
 [[ Lights() ]]<br>
- [[ Describe() ]]<br>
- [[ LightOn() ]]<br>
- [[ LightOff() ]]<br>
- [[ LightBrightness ]]<br>
- [[ LightHue ]]<br>
- [[ LightSaturation ]]
+*[[ Describe() ]]<br>
+*[[ LightOn() ]]<br>
+*[[ LightOff() ]]<br>
+*[[ LightBrightness ]]<br>
+*[[ LightHue ]]<br>
+*[[ LightSaturation ]]
 
 ### Info Settings
 
